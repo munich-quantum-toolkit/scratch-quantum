@@ -3,16 +3,17 @@
 The quantum computing extension for Scratch is described in {cite:p}`qce_2026_01`.
 It is part of the Munich Quantum Toolkit (MQT), which is described in {cite:p}`mqt`.
 
-When you use the extension in your teaching or research, please cite:
+## Citing the extension
+
+```{include} _citation.md
+
+```
+
+## Citing the MQT
+
+When referring to the Munich Quantum Toolkit as a whole, cite the MQT Handbook:
 
 ```bibtex
-@inproceedings{qce_2026_01,
-  title     = {{Teaching Quantum Design Automation with Block-Based Programming}},
-  author    = {D. Rovara and R. Wille},
-  booktitle = {IEEE International Conference on Quantum Computing and Engineering (QCE)},
-  year      = {2026},
-}
-
 @inproceedings{mqt,
   title               = {The {{MQT}} Handbook: {{A}} Summary of Design Automation Tools and Software for Quantum Computing},
   shorttitle          = {The MQT Handbook},
@@ -25,6 +26,8 @@ When you use the extension in your teaching or research, please cite:
   addendum            = {A live version of this document is available at \url{https://mqt.readthedocs.io}},
 }
 ```
+
+## Publications
 
 ```{bibliography}
 

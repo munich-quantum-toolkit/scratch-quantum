@@ -33,15 +33,15 @@ They were evaluated in a user study with 24 students in two formats, a supervise
 Prerequisites
 : Basic knowledge of qubits and gates is assumed; the {doc}`../quantum-basics` page covers what is needed.
 Previous experience with Scratch or with design automation is not needed, because exercise 1 introduces Scratch.
-For the first circuits, point your students to the {doc}`../quickstart` page.
+For the first circuits, point users to the {doc}`../quickstart` page.
 
 Pacing
 : If a group takes longer on an exercise, it can move on to the next exercise without finishing.
 
 Format
-: We suggest that students work in pairs with one laptop per pair.
+: We suggest that users work in pairs with one laptop per pair.
 You can hand out the exercise sheets on paper or share the pages of this documentation.
-Every student needs a browser; nothing has to be installed.
+Every user needs a browser; nothing has to be installed.
 
 Materials
 : Each exercise page links its template project.

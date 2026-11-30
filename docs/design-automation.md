@@ -98,7 +98,7 @@ The circuit now needs 4 qubits, because the decomposition adds one helper qubit 
 The 3 gates grow to 35 gates: 14 `T` and `T†` gates, 14 `CX` gates, 5 `H` gates, and 2 `S` gates.
 Almost all of them come from the single Toffoli gate.
 
-Now add more controls to the Toffoli gate and watch the counts grow.
+Now add more controls to the Toffoli gate and observe how the counts grow.
 For three controls, give the register 4 qubits, use qubit 3 as the target of both `X` gates, and nest a second `and` block:
 
 ```{scratchblocks}

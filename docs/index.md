@@ -1,8 +1,13 @@
 # Quantum Computing Extension for Scratch
 
-The quantum computing extension adds quantum computing blocks to the Scratch editor.
-With it, you build quantum circuits by snapping blocks together, run them on a built-in simulator, estimate the resources they need, and export them to the MQT compiler toolchain.
-Developed by the Chair for Design Automation, Technical University of Munich, as part of the [Munich Quantum Toolkit (MQT)](https://mqt.readthedocs.io).
+As quantum circuits grow beyond small toy examples, preparing them for execution on real hardware becomes increasingly complex.
+Design automation methods take over this work: compilation adapts circuits to a specific device, resource estimation evaluates their cost, and verification checks their correctness.
+For newcomers, however, these concepts come with a steep learning curve, especially when quantum circuits are introduced through textual programming languages.
+
+Scratch for Quantum Computing lowers this barrier.
+It adds a Quantum extension to Scratch, a widely used block-based programming environment, so that quantum circuits can be built from blocks, combined with classical program logic, and analyzed with design automation techniques directly in the browser.
+The extension includes a statevector simulator and a resource estimator, and it exports circuits to the MQT compiler toolchain.
+It is developed by the Chair for Design Automation at the Technical University of Munich as part of the [Munich Quantum Toolkit (MQT)](https://mqt.readthedocs.io).
 
 ```{button-link} https://munich-quantum-toolkit.github.io/scratch-quantum/
 :color: primary
@@ -24,13 +29,12 @@ apply [X v] gate to (qubit (1) of register [q] :: extension) :: extension
 say <measure (qubit (0) of register [q] :: extension) :: extension>
 ```
 
-## Why this extension
+## Circuits in Scratch programs
 
-The extension is built to teach _quantum design automation_: the methods that compile, estimate the resources of, and verify quantum circuits so that nobody has to do it by hand.
-These methods are hard to learn from textual representations such as OpenQASM or MLIR, and graphical circuit editors only loosely connect to them.
-Blocks make them approachable, because you see and change a circuit directly {cite:p}`qce_2026_01`.
+Textual representations such as OpenQASM or MLIR make design automation methods hard to follow for newcomers, and graphical circuit editors are only loosely connected to these methods.
+In the extension, a circuit is shown as blocks that can be inspected and changed directly {cite:p}`qce_2026_01`.
 
-Your circuits live inside normal Scratch programs.
+Quantum circuits are part of ordinary Scratch programs.
 Loops, conditionals and variables work around and inside a circuit, so a repeated step is a `repeat` block instead of a long circuit that is unrolled by hand.
 The following script prepares a GHZ state on four qubits.
 Create a variable `i` first; this counter variable selects the target of each controlled X gate, so a larger GHZ state only needs a larger register and more repetitions:
@@ -50,7 +54,7 @@ say <measure (qubits of register [q] :: extension) :: extension>
 ```
 
 Simulation and resource estimation run in the same editor, and you switch between them by exchanging a single block.
-The {doc}`MLIR export <mlir-export>` then opens the path to the wider quantum software ecosystem, so you can continue with the circuits you built.
+The {doc}`MLIR export <mlir-export>` writes the circuits to a file that the MQT compiler toolchain can process further.
 
 ## Where to start
 
@@ -62,6 +66,14 @@ If you want to change the extension or run the editor yourself, read the {doc}`d
 
 If you are interested in the background of the extension, have a look at the publications in the {doc}`publication list <references>`.
 If you are having trouble using the extension, please let us know on our {doc}`support page <support>`.
+
+## Citation
+
+```{include} _citation.md
+
+```
+
+The {doc}`references` page lists further publications, including the MQT Handbook.
 
 ```{toctree}
 :hidden:
