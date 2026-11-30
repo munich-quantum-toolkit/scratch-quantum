@@ -47,6 +47,7 @@ source_suffix = [".md"]
 
 exclude_patterns = [
     "_build",
+    "_citation.md",
     "superpowers",
     "Thumbs.db",
     ".DS_Store",

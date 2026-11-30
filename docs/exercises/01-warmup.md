@@ -20,7 +20,7 @@ Complete the block by dragging in the `x-position` and `y-position` variables fr
 (y position)
 ```
 
-Then, add the completed `if-then-else` block to the main program (under "When [GREEN FLAG] clicked") and try it out!
+Then, add the completed `if-then-else` block to the main program (under "When [GREEN FLAG] clicked") and try it out.
 
 _Try to experiment some more to get a solid grasp of how to use Scratch._
 

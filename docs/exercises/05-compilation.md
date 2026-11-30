@@ -25,7 +25,7 @@ Update one of the circuits to reduce the number of `SWAP` gates and then perform
 apply SWAP gate to (qubit (0) of register [q] :: extension) and (qubit (1) of register [q] :: extension) :: extension
 ```
 
-**(c)** Verify that your circuit is still correct!
+**(c)** Verify that your circuit is still correct.
 Use the unmodified circuit as an inverse by once again dragging its blocks to the end of the main circuit, bottom to top.
 Then, add a measurement on all qubits.
 Finally, **change the execution mode** from resource estimation to simulation ("Run Quantum Circuits").

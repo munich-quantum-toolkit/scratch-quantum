@@ -13,13 +13,15 @@
 
 # Quantum Computing Extension for Scratch
 
-The quantum computing extension adds quantum computing blocks to the Scratch editor.
-With it, you build quantum circuits by snapping blocks together, run them on a built-in simulator, estimate the resources they need, and export them to the MQT compiler toolchain.
-Developed by the Chair for Design Automation, Technical University of Munich, as part of the [_Munich Quantum Toolkit (MQT)_](https://mqt.readthedocs.io).
+As quantum circuits grow beyond small toy examples, preparing them for execution on real hardware becomes increasingly complex.
+Design automation methods take over this work: compilation adapts circuits to a specific device, resource estimation evaluates their cost, and verification checks their correctness.
+For newcomers, however, these concepts come with a steep learning curve, especially when quantum circuits are introduced through textual programming languages.
 
-The extension is built to teach _quantum design automation_ (compilation, resource estimation, and verification), which is hard to learn from textual representations.
-Because quantum circuits live inside normal Scratch programs, loops, conditionals, and variables work around and inside them, instead of unrolling a loop into a long circuit as in circuit editors.
-Simulation and resource estimation run in the same place, and the MLIR export opens the path to the wider quantum software ecosystem; see the [paper](#cite-this) for details.
+Scratch for Quantum Computing lowers this barrier.
+It adds a Quantum extension to Scratch, a widely used block-based programming environment, so that quantum circuits can be built from blocks, combined with classical program logic, and analyzed with design automation techniques directly in the browser.
+Because circuits are part of ordinary Scratch programs, loops, conditionals, and variables work around and inside them, and a repeated step does not have to be unrolled into a long circuit.
+The extension includes a statevector simulator and a resource estimator, and it exports circuits to the MQT compiler toolchain.
+It is developed by the Chair for Design Automation at the Technical University of Munich as part of the [_Munich Quantum Toolkit (MQT)_](https://mqt.readthedocs.io); see the [paper](#cite-this) for details.
 
 <p align="center">
   <a href="https://mqt.readthedocs.io/projects/scratch-quantum">
@@ -36,9 +38,9 @@ Simulation and resource estimation run in the same place, and the MLIR export op
 - Statevector simulation directly inside Scratch
 - Resource estimation with configurable gate decomposition options
 - Export of circuits to the MQT `qc` MLIR dialect
-- Ready-to-use exercises for teaching quantum computing
+- Exercises with template projects for teaching quantum design automation
 
-If you have any questions, feel free to create an [issue](https://github.com/munich-quantum-toolkit/scratch-quantum/issues) on [GitHub](https://github.com/munich-quantum-toolkit/scratch-quantum).
+For questions, please open an [issue](https://github.com/munich-quantum-toolkit/scratch-quantum/issues) on [GitHub](https://github.com/munich-quantum-toolkit/scratch-quantum).
 
 ## Building the Editor
 
@@ -97,16 +99,21 @@ To support this endeavor, please consider:
 
 Please cite the work that best fits your use case.
 
-### The quantum computing extension for Scratch
+### Scratch for Quantum Computing
 
-When citing the extension or its use in teaching, cite the QCE paper:
+If you use Scratch for Quantum Computing in your teaching or research, please cite:
+
+D. Rovara and R. Wille.
+Teaching Quantum Design Automation with Block-Based Programming.
+In _IEEE International Conference on Quantum Computing and Engineering (QCE)_, 2026.
+[PDF](https://www.cda.cit.tum.de/files/eda/2026_qce_teaching_quantum_design_automation_with_block-based_programming.pdf)
 
 ```bibtex
-@inproceedings{qce_2026_01,
-  title     = {{Teaching Quantum Design Automation with Block-Based Programming}},
-  author    = {D. Rovara and R. Wille},
+@inproceedings{rovara2026teaching,
+  author    = {Rovara, Damian and Wille, Robert},
+  title     = {Teaching Quantum Design Automation with Block-Based Programming},
   booktitle = {IEEE International Conference on Quantum Computing and Engineering (QCE)},
-  year      = {2026},
+  year      = {2026}
 }
 ```
 
