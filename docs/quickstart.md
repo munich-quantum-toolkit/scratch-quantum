@@ -13,13 +13,6 @@ Click the "Add Extension" button in the bottom-left corner of the editor and cho
 The "Quantum" category then appears at the bottom of the block palette.
 Projects that already contain quantum blocks, such as the exercise templates, load the extension automatically.
 
-```{note}
-The editor's interface language follows the language setting of your browser.
-You can change it in the language menu of the editor (the globe icon in the menu bar) or force English by adding `?locale=en` to the URL, as in [{{ editor_url }}?locale=en](https://munich-quantum-toolkit.github.io/scratch-quantum/?locale=en).
-The Quantum blocks are currently available in English only, so with a German browser, for example, the interface is German and the Quantum blocks are English.
-The button and category names on this page refer to the English interface.
-```
-
 ## Build your first circuit
 
 A quantum circuit is a script that starts with the `Quantum Circuit` hat block.

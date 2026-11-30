@@ -39,9 +39,9 @@ Pacing
 : If a group takes longer on an exercise, it can move on to the next exercise without finishing.
 
 Format
-: We suggest that users work in pairs with one laptop per pair.
+: The exercises are meant to be worked on individually.
 You can hand out the exercise sheets on paper or share the pages of this documentation.
-Every user needs a browser; nothing has to be installed.
+Users do not need to install anything, because all required software runs in the browser.
 
 Materials
 : Each exercise page links its template project.
