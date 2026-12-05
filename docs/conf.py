@@ -58,8 +58,8 @@ exclude_patterns = [
 pygments_style = "colorful"
 
 intersphinx_mapping = {
-    "mqt": ("https://mqt.readthedocs.io/en/latest", None),
-    "core": ("https://mqt.readthedocs.io/projects/core/en/latest", None),
+    "mqt": ("https://mqt.readthedocs.io/latest", None),
+    "core": ("https://mqt.readthedocs.io/projects/core/latest", None),
 }
 
 myst_enable_extensions = [
@@ -78,7 +78,7 @@ myst_heading_anchors = 3
 class CDAStyle(UnsrtStyle):
     """Custom style for including PDF links."""
 
-    def format_url(self, _e: Entry) -> HRef:  # noqa: PLR6301
+    def format_url(self, _e: Entry) -> HRef:
         """Format URL field as a link to the PDF.
 
         Returns:
