@@ -58,8 +58,8 @@ exclude_patterns = [
 pygments_style = "colorful"
 
 intersphinx_mapping = {
-    "mqt": ("https://mqt.readthedocs.io/en/latest", None),
-    "core": ("https://mqt.readthedocs.io/projects/core/en/latest", None),
+    "mqt": ("https://mqt.readthedocs.io/latest", None),
+    "core": ("https://mqt.readthedocs.io/projects/core/latest", None),
 }
 
 myst_enable_extensions = [
