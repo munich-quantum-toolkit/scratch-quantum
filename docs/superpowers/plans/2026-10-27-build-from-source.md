@@ -1760,7 +1760,7 @@ npm test        # run the tests of the extension
 npm run build   # build the editor into build/
 ```
 
-The [development guide](https://mqt.readthedocs.io/projects/scratch-quantum/en/latest/development.html) explains the details.
+The [development guide](https://mqt.readthedocs.io/projects/scratch-quantum/latest/development.html) explains the details.
 ````
 
 - [ ] **Step 3: `docs/development.md`**

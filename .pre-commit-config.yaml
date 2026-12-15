@@ -1,11 +1,14 @@
 # To run all pre-commit checks, use:
 #
-#     pre-commit run -a
+#     uvx prek run -a
 #
-# To install pre-commit hooks that run every time you commit:
+# To install or update prek and set up hooks that run every time you commit:
 #
-#     pre-commit install
+#     uv tool install --upgrade prek
+#     prek install
 #
+
+minimum_prek_version: "0.6.0"
 
 ci:
   autoupdate_commit_msg: "⬆️🪝 update pre-commit hooks"
@@ -17,63 +20,62 @@ ci:
 exclude: ^(patches/|vm/tap-snapshots/|docs/superpowers/)
 
 repos:
+  ## Standard hooks
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
     hooks:
+      - id: check-merge-conflict
+        priority: 0
       - id: check-added-large-files
         args: ["--maxkb=2048"]
+        priority: 0
       - id: check-case-conflict
+        priority: 0
       - id: check-vcs-permalinks
-      - id: check-merge-conflict
+        priority: 0
       - id: check-symlinks
+        priority: 0
       - id: check-json
+        priority: 0
       - id: check-toml
+        priority: 0
       - id: check-yaml
+        priority: 0
       - id: debug-statements
-      - id: end-of-file-fixer
+        priority: 0
       - id: mixed-line-ending
+        priority: 1
+      - id: end-of-file-fixer
+        priority: 2
+        stage_fixed: true
       - id: trailing-whitespace
+        priority: 3
+        stage_fixed: true
+
+  ## Normalize typography
   - repo: https://github.com/sirosen/texthooks
     rev: 0.7.1
     hooks:
       - id: fix-ligatures
+        priority: 4
       - id: fix-smartquotes
-  - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.9.26
-    hooks:
-      - id: uv-lock
-  - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.14.13
-    hooks:
-      - id: ruff-check
-      - id: ruff-format
-  - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.8.0
-    hooks:
-      - id: prettier
-        types_or: [yaml, markdown, html, css, scss, javascript, json]
-        # The extension follows the eslint style of upstream Scratch.
-        exclude: ^(vm|gui)/
-  - repo: https://github.com/adhtruong/mirrors-typos
-    rev: v1.42.0
-    hooks:
-      - id: typos
-  - repo: local
-    hooks:
-      - id: disallow-caps
-        name: Disallow improper capitalization
-        language: pygrep
-        entry: PyBind|Numpy|Cmake|CCache|Github|PyTest|Mqt|Tum|MQTopt|MQTref
-        exclude: .pre-commit-config.yaml
+        priority: 5
+
+  ## Check JSON schemata
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.38.2
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
+        priority: 0
       - id: check-readthedocs
+        priority: 0
       - id: check-renovate
         additional_dependencies: [json5]
+        priority: 0
+
+  ## Check for security issues in GitHub Actions workflows
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
       - id: zizmor
         args:
@@ -83,18 +85,47 @@ repos:
             "--min-confidence=low",
             "--persona=pedantic",
           ]
-  - repo: https://github.com/emzeat/mz-lictools
-    rev: v2.9.0
-    hooks:
-      - id: license-tools
-  - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.30.3
-    hooks:
-      - id: pyproject-fmt
+        priority: 0
+
+  ## Check pyproject.toml file
   - repo: https://github.com/henryiii/validate-pyproject-schema-store
-    rev: 2026.01.10
+    rev: 2026.11.27
     hooks:
       - id: validate-pyproject
+        priority: 0
+
+  ## Ensure uv.lock is up to date
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.10
+    hooks:
+      - id: uv-lock
+        priority: 0
+
+  ## Check for common capitalization mistakes
+  - repo: local
+    hooks:
+      - id: disallow-caps
+        name: Disallow improper capitalization
+        language: pygrep
+        entry: PyBind|Numpy|Cmake|CCache|Github|PyTest|Mqt|Tum|MQTopt|MQTref
+        exclude: .pre-commit-config.yaml
+        priority: 0
+
+  ## Check for typos
+  - repo: https://github.com/adhtruong/mirrors-typos
+    rev: v1.52.2
+    hooks:
+      - id: typos
+        priority: 6
+
+  ## Check license headers
+  - repo: https://github.com/emzeat/mz-lictools
+    rev: v2.10.0
+    hooks:
+      - id: license-tools
+        priority: 7
+
+  ## Format BibTeX files with bibtex-tidy
   - repo: https://github.com/FlamingTempura/bibtex-tidy
     rev: v1.14.0
     hooks:
@@ -111,3 +142,31 @@ repos:
             "--trailing-commas",
             "--remove-empty-fields",
           ]
+        priority: 8
+
+  ## Format configuration files with prettier
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: v3.10.1
+    hooks:
+      - id: prettier
+        types_or: [yaml, markdown, html, css, scss, javascript, json]
+        # The extension follows the eslint style of upstream Scratch.
+        exclude: ^(vm|gui)/
+        priority: 8
+
+  ## Format pyproject.toml with pyproject-fmt
+  - repo: https://github.com/tox-dev/pyproject-fmt
+    rev: v2.31.2
+    hooks:
+      - id: pyproject-fmt
+        priority: 8
+
+  ## Format and lint Python files with ruff
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff-check
+        require_serial: true
+        priority: 9
+      - id: ruff-format
+        priority: 10

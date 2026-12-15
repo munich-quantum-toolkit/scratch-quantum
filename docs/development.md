@@ -177,15 +177,6 @@ Cite the publications with `{cite:p}` and the keys `qce_2026_01` and `mqt`; see 
 
 ### Publishing on Read the Docs
 
-The documentation is built and hosted by [Read the Docs](https://about.readthedocs.com/) and appears as a part of the Munich Quantum Toolkit documentation at `https://mqt.readthedocs.io/projects/scratch-quantum`.
-The build is configured in `.readthedocs.yaml` at the root of the repository.
-It installs the dependencies with `uv` and builds the HTML version and a zipped HTML version.
-
-You set up the project once on Read the Docs, as a maintainer of the MQT project:
-
-1. Import the repository `munich-quantum-toolkit/scratch-quantum` as a new project.
-2. Give the project the slug `scratch-quantum`.
-3. Add the project as a subproject of the MQT project.
-   Read the Docs then serves it below `https://mqt.readthedocs.io/projects/scratch-quantum`.
-
-From then on, every push triggers a build.
+GitHub Actions builds the documentation for pull requests, pushes to `main`, and version tags.
+The publishing workflow uploads the HTML and an offline ZIP to [Read the Docs](https://about.readthedocs.com/) using the `READTHEDOCS_TOKEN` secret.
+The `scratch-quantum` project is hosted as a subproject of the [Munich Quantum Toolkit documentation](https://mqt.readthedocs.io/projects/scratch-quantum).
