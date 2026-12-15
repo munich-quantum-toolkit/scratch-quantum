@@ -119,6 +119,7 @@ mlir-export
 development
 architecture
 contributing
+ai_usage
 ```
 
 ```{toctree}
