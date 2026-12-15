@@ -25,12 +25,11 @@ It is developed by the Chair for Design Automation at the Technical University o
 
 <p align="center">
   <a href="https://mqt.readthedocs.io/projects/scratch-quantum">
-  <picture><img width=200 height=36 src="https://img.shields.io/badge/documentation-blue?style=for-the-badge&logo=read%20the%20docs" alt="Documentation"
-  /></picture></a>
+  <picture><img width=200 height=36 src="https://img.shields.io/badge/documentation-blue?style=for-the-badge&logo=read%20the%20docs" alt="Documentation" /></picture></a>
   &nbsp;&nbsp;
   <a href="https://munich-quantum-toolkit.github.io/scratch-quantum/">
-  <picture><img width=200 height=36 src="https://img.shields.io/badge/open%20the%20editor-blue?style=for-the-badge" alt="Open the editor"
-  /></picture></a>
+  <picture><img width=200 height=36 src="https://img.shields.io/badge/open%20the%20editor-blue?style=for-the-badge" alt="Open the editor" /></picture>
+  </a>
 </p>
 
 ## Key Features
