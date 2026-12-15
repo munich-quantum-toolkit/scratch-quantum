@@ -1,10 +1,24 @@
+<!--- This file has been generated from an external template. Please do not modify it directly. -->
+<!--- Changes should be contributed to https://github.com/munich-quantum-toolkit/templates. -->
+
 # Support
 
-If you found a bug or want to suggest a feature, please open an issue in the [issue tracker](https://github.com/munich-quantum-toolkit/scratch-quantum/issues).
-To help us reproduce a problem, include the following:
+If you are stuck with a problem using MQT Scratch Quantum or have questions, please get
+in touch at our [Issues] or [Discussions]. We'd love to help.
 
-- the browser and its version,
-- the steps that lead to the problem, and
-- if possible, the project as an `.sb3` file.
+You can save time by following this procedure when reporting a problem:
 
-If you have questions about the Munich Quantum Toolkit (MQT) in general, have a look at the [MQT documentation](https://mqt.readthedocs.io).
+- Do try to solve the problem on your own first.
+- Search through past [Issues] and [Discussions] to see if someone else already
+  had the same problem.
+- Before filing a bug report, try to create a minimal reproducible example (MRE)
+  that reproduces the problem. It is much easier to identify the cause for the
+  problem if a handful of lines suffice to show that something is not working.
+
+You can also always reach us at
+[quantum.cda@xcit.tum.de](mailto:quantum.cda@xcit.tum.de).
+
+<!-- Links -->
+
+[Issues]: https://github.com/munich-quantum-toolkit/scratch-quantum/issues
+[Discussions]: https://github.com/munich-quantum-toolkit/scratch-quantum/discussions
