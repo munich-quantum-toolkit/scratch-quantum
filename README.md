@@ -23,14 +23,14 @@ Because circuits are part of ordinary Scratch programs, loops, conditionals, and
 The extension includes a statevector simulator and a resource estimator, and it exports circuits to the MQT compiler toolchain.
 It is developed by the Chair for Design Automation at the Technical University of Munich as part of the [_Munich Quantum Toolkit (MQT)_](https://mqt.readthedocs.io); see the [paper](#cite-this) for details.
 
-<!-- The picture wrappers keep the badge corners square in GitHub's README renderer. -->
-
 <p align="center">
   <a href="https://mqt.readthedocs.io/projects/scratch-quantum">
-  <picture><img width=200 height=36 src="https://img.shields.io/badge/documentation-blue?style=for-the-badge&logo=read%20the%20docs" alt="Documentation" /></picture></a>
+  <picture><img width=200 height=36 src="https://img.shields.io/badge/documentation-blue?style=for-the-badge&logo=read%20the%20docs" alt="Documentation"
+  /></picture></a>
   &nbsp;&nbsp;
   <a href="https://munich-quantum-toolkit.github.io/scratch-quantum/">
-  <picture><img width=200 height=36 src="https://img.shields.io/badge/open%20the%20editor-blue?style=for-the-badge" alt="Open the editor" /></picture></a>
+  <picture><img width=200 height=36 src="https://img.shields.io/badge/open%20the%20editor-blue?style=for-the-badge" alt="Open the editor"
+  /></picture></a>
 </p>
 
 ## Key Features
